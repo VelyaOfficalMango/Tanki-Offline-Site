@@ -1,2 +1,3 @@
-# Tanki-Offline-Site
-Сайт в котором можно играть в нашу игру без скачивания и онлайн!
+# Tanki-Offline-Legacy
+
+Открытый исходный код игры TOLegacy сайт: projectk.gt.tc
